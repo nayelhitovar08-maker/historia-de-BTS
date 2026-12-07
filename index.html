@@ -21,12 +21,12 @@ body {
 header {
     background: linear-gradient(135deg, #170009, #a00035);
     text-align: center;
-    padding: 65px 20px;
+    padding: 70px 20px;
 }
 
 header h1 {
-    font-size: 55px;
-    letter-spacing: 8px;
+    font-size: 60px;
+    letter-spacing: 10px;
 }
 
 header p {
@@ -36,7 +36,7 @@ header p {
 
 nav {
     background: #171717;
-    padding: 18px;
+    padding: 20px;
     text-align: center;
 }
 
@@ -52,14 +52,18 @@ nav a:hover {
 }
 
 section {
-    padding: 45px 7%;
+    padding: 50px 7%;
     text-align: center;
 }
 
 h2 {
     color: #ff2868;
     margin-bottom: 25px;
-    font-size: 30px;
+    font-size: 32px;
+}
+
+p {
+    line-height: 1.8;
 }
 
 .members {
@@ -73,27 +77,28 @@ h2 {
     border: 1px solid #a00035;
     border-radius: 12px;
     overflow: hidden;
-    padding-bottom: 18px;
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
 }
 
 .card img {
     width: 100%;
-    height: 250px;
+    height: 280px;
     object-fit: cover;
 }
 
 .card h3 {
-    margin-top: 15px;
+    margin: 15px 0 8px;
     color: #ff2868;
-}
-
-p {
-    line-height: 1.7;
 }
 
 .group img {
     width: 90%;
-    max-width: 750px;
+    max-width: 800px;
     border-radius: 15px;
     margin: 20px;
 }
@@ -109,13 +114,35 @@ p {
     background: #a00035;
     padding: 18px 25px;
     border-radius: 10px;
+    font-weight: bold;
+}
+
+.highlight {
+    background: linear-gradient(135deg, #22000d, #57001e);
+    border-radius: 15px;
+    padding: 35px;
 }
 
 footer {
     background: #171717;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
     color: #ff8aaa;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 40px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
 }
 </style>
 </head>
@@ -125,24 +152,26 @@ footer {
 <header>
     <h1>BTS</h1>
     <p>THE LEGACY · MUSIC · DREAMS · PURPLE</p>
-    <p>Una historia que cambió la música para siempre</p>
+    <p>Una historia que cambió la música para siempre 💜</p>
 </header>
 
 <nav>
     <a href="#historia">Historia</a>
     <a href="#integrantes">Integrantes</a>
-    <a href="#impacto">Impacto</a>
+    <a href="#impacto">Impacto mundial</a>
     <a href="#discografia">Discografía</a>
 </nav>
 
 <section id="historia">
     <h2>La historia de BTS</h2>
     <p>
-    BTS es un grupo surcoreano formado por Big Hit Entertainment.
-    Debutó el 13 de junio de 2013 y está integrado por siete artistas:
-    RM, Jin, SUGA, j-hope, Jimin, V y Jungkook.
-    Su música transmite mensajes sobre los sueños, la juventud,
-    el amor propio y la superación.
+        BTS es un grupo surcoreano formado por Big Hit Entertainment.
+        Debutó el 13 de junio de 2013 y está integrado por siete artistas:
+        RM, Jin, SUGA, j-hope, Jimin, V y Jungkook.
+        Su música transmite mensajes sobre los sueños, la juventud,
+        el amor propio, la amistad y la superación.
+        Con su talento y dedicación lograron conquistar escenarios
+        y corazones alrededor del mundo.
     </p>
 </section>
 
@@ -152,45 +181,45 @@ footer {
     <div class="members">
 
         <div class="card">
-            <img src="images/rm.jpg" alt="RM">
+            <img src="images/rm.jpg.jpeg" alt="RM">
             <h3>RM</h3>
             <p>Líder y rapero de BTS.</p>
         </div>
 
         <div class="card">
-            <img src="images/jin.jpg" alt="Jin">
+            <img src="images/jin.jpg.jpeg" alt="Jin">
             <h3>JIN</h3>
             <p>Vocalista del grupo.</p>
         </div>
 
         <div class="card">
-            <img src="images/suga.jpg" alt="SUGA">
+            <img src="images/suga.jpg.jpeg" alt="SUGA">
             <h3>SUGA</h3>
             <p>Rapero, productor y compositor.</p>
         </div>
 
         <div class="card">
-            <img src="images/jhope.jpg" alt="j-hope">
+            <img src="images/jhope.jpg.jpeg" alt="j-hope">
             <h3>J-HOPE</h3>
-            <p>Rapero y bailarín.</p>
+            <p>Rapero, bailarín y productor.</p>
         </div>
 
         <div class="card">
-            <img src="images/jimin.jpg" alt="Jimin">
+            <img src="images/jimin.jpg.jpeg" alt="Jimin">
             <h3>JIMIN</h3>
             <p>Vocalista y bailarín.</p>
         </div>
 
         <div class="card">
-            <img src="images/v.jpg" alt="V">
+            <img src="images/v.jpg.jpeg" alt="V">
             <h3>V</h3>
             <p>Vocalista de BTS.</p>
         </div>
 
         <div class="card">
-            <img src="images/jungkook.jpg" alt="Jungkook">
+            <img src="images/jungkook.jpg.jpeg" alt="Jungkook">
             <h3>JUNGKOOK</h3>
-            <p>Vocalista principal.</p>
+            <p>Vocalista principal y bailarín.</p>
         </div>
 
     </div>
@@ -198,22 +227,33 @@ footer {
 
 <section class="group">
     <h2>BTS como grupo</h2>
-    <img src="images/bts-grupo.jpg" alt="BTS juntos">
-    <p>Siete integrantes, una historia y millones de corazones unidos por la música.</p>
+
+    <img src="images/bts-grupo.jpg.jpeg" alt="BTS juntos">
+
+    <p>
+        Siete integrantes, una historia y millones de corazones
+        unidos por la música. BTS representa esfuerzo, amistad,
+        talento y perseverancia.
+    </p>
 </section>
 
 <section id="impacto">
-    <h2>BTS PAVED THE WAY</h2>
-    <p>
-    Esta expresión significa que BTS abrió caminos para que otros artistas
-    surcoreanos tuvieran mayor reconocimiento internacional.
-    El grupo llevó el K-pop a escenarios y públicos de todo el mundo,
-    demostrando que la música puede unir culturas e idiomas.
-    </p>
+    <div class="highlight">
+        <h2>BTS PAVED THE WAY</h2>
+
+        <p>
+            Esta expresión significa que BTS abrió caminos para que
+            otros artistas surcoreanos tuvieran mayor reconocimiento
+            internacional. El grupo llevó el K-pop a escenarios y
+            públicos de todo el mundo, demostrando que la música
+            puede unir culturas e idiomas.
+        </p>
+    </div>
 </section>
 
 <section id="discografia">
     <h2>Discografía</h2>
+
     <div class="album-list">
         <div class="album">2 COOL 4 SKOOL</div>
         <div class="album">DARK & WILD</div>
