@@ -1,0 +1,44 @@
+
+<!-- FOTOGRAFÍA DE RM -->
+<img src="images/rm.jpg" alt="RM - Kim Namjoon">
+
+<!-- FOTOGRAFÍA DE JIN -->
+<img src="images/jin.jpg" alt="Jin - Kim Seokjin">
+
+<!-- FOTOGRAFÍA DE SUGA -->
+<img src="images/suga.jpg" alt="Suga - Min Yoongi">
+
+<!-- FOTOGRAFÍA DE J-HOPE -->
+<img src="images/jhope.jpg" alt="J-Hope - Jung Hoseok">
+
+<!-- FOTOGRAFÍA DE JIMIN -->
+<img src="images/jimin.jpg" alt="Jimin - Park Jimin">
+
+<!-- FOTOGRAFÍA DE V -->
+<img src="images/v.jpg" alt="V - Kim Taehyung">
+
+<!-- FOTOGRAFÍA DE JUNGKOOK -->
+<img src="images/jungkook.jpg" alt="Jungkook - Jeon Jungkook">
+
+<!-- FOTOGRAFÍA GRUPAL -->
+<img src="images/bts-grupo.jpg" alt="BTS - Los siete integrantes">
+
+.member-photo {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background: #151515;
+    border-bottom: 3px solid #ff1238;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s;
+}
+
+.member:hover .member-photo img {
+    transform: scale(1.08);
+}
