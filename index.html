@@ -12,6 +12,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background: #090909;
     color: white;
@@ -21,12 +25,12 @@ body {
 header {
     background: linear-gradient(135deg, #170009, #a00035);
     text-align: center;
-    padding: 70px 20px;
+    padding: 75px 20px;
 }
 
 header h1 {
-    font-size: 60px;
-    letter-spacing: 10px;
+    font-size: 65px;
+    letter-spacing: 12px;
 }
 
 header p {
@@ -38,13 +42,17 @@ nav {
     background: #171717;
     padding: 20px;
     text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
+    margin: 10px;
     font-weight: bold;
+    display: inline-block;
 }
 
 nav a:hover {
@@ -52,7 +60,7 @@ nav a:hover {
 }
 
 section {
-    padding: 50px 7%;
+    padding: 55px 7%;
     text-align: center;
 }
 
@@ -64,6 +72,11 @@ h2 {
 
 p {
     line-height: 1.8;
+}
+
+.intro {
+    max-width: 900px;
+    margin: auto;
 }
 
 .members {
@@ -78,7 +91,7 @@ p {
     border-radius: 12px;
     overflow: hidden;
     padding-bottom: 20px;
-    transition: transform 0.3s;
+    transition: 0.3s;
 }
 
 .card:hover {
@@ -94,6 +107,52 @@ p {
 .card h3 {
     margin: 15px 0 8px;
     color: #ff2868;
+}
+
+.stories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.story {
+    background: #171717;
+    border: 1px solid #8b0030;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.story:hover {
+    transform: translateY(-5px);
+    border-color: #ff2868;
+}
+
+.story img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.story-content {
+    padding: 22px;
+}
+
+.story h3 {
+    color: #ff2868;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.story h4 {
+    color: #ff8aaa;
+    margin: 15px 0 7px;
+}
+
+.story p {
+    color: #dddddd;
+    font-size: 14px;
 }
 
 .group img {
@@ -132,12 +191,12 @@ footer {
 
 @media(max-width: 600px) {
     header h1 {
-        font-size: 40px;
+        font-size: 42px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 8px;
+        margin: 7px;
+        font-size: 13px;
     }
 
     section {
@@ -158,21 +217,29 @@ footer {
 <nav>
     <a href="#historia">Historia</a>
     <a href="#integrantes">Integrantes</a>
-    <a href="#impacto">Impacto mundial</a>
+    <a href="#historias">Sus historias</a>
+    <a href="#impacto">Impacto</a>
     <a href="#discografia">Discografía</a>
 </nav>
 
 <section id="historia">
     <h2>La historia de BTS</h2>
-    <p>
-        BTS es un grupo surcoreano formado por Big Hit Entertainment.
-        Debutó el 13 de junio de 2013 y está integrado por siete artistas:
+    <div class="intro">
+        <p>
+        BTS, también conocido como Bangtan Sonyeondan,
+        es un grupo surcoreano formado por Big Hit Entertainment.
+        Debutó el 13 de junio de 2013 con siete integrantes:
         RM, Jin, SUGA, j-hope, Jimin, V y Jungkook.
-        Su música transmite mensajes sobre los sueños, la juventud,
-        el amor propio, la amistad y la superación.
-        Con su talento y dedicación lograron conquistar escenarios
-        y corazones alrededor del mundo.
-    </p>
+
+        Desde sus comienzos, el grupo se destacó por sus canciones
+        con mensajes sobre la juventud, los sueños, las dificultades,
+        el amor propio y la superación personal.
+
+        Con esfuerzo, talento y una conexión especial con sus seguidores,
+        BTS llegó a convertirse en uno de los grupos más reconocidos
+        de la música internacional.
+        </p>
+    </div>
 </section>
 
 <section id="integrantes">
@@ -183,25 +250,25 @@ footer {
         <div class="card">
             <img src="images/rm.jpg.jpeg" alt="RM">
             <h3>RM</h3>
-            <p>Líder y rapero de BTS.</p>
+            <p>Líder y rapero.</p>
         </div>
 
         <div class="card">
             <img src="images/jin.jpg.jpeg" alt="Jin">
             <h3>JIN</h3>
-            <p>Vocalista del grupo.</p>
+            <p>Vocalista.</p>
         </div>
 
         <div class="card">
             <img src="images/suga.jpg.jpeg" alt="SUGA">
             <h3>SUGA</h3>
-            <p>Rapero, productor y compositor.</p>
+            <p>Rapero y productor.</p>
         </div>
 
         <div class="card">
             <img src="images/jhope.jpg.jpeg" alt="j-hope">
             <h3>J-HOPE</h3>
-            <p>Rapero, bailarín y productor.</p>
+            <p>Rapero y bailarín.</p>
         </div>
 
         <div class="card">
@@ -213,14 +280,280 @@ footer {
         <div class="card">
             <img src="images/v.jpg.jpeg" alt="V">
             <h3>V</h3>
-            <p>Vocalista de BTS.</p>
+            <p>Vocalista.</p>
         </div>
 
         <div class="card">
             <img src="images/jungkook.jpg.jpeg" alt="Jungkook">
             <h3>JUNGKOOK</h3>
-            <p>Vocalista principal y bailarín.</p>
+            <p>Vocalista principal.</p>
         </div>
+
+    </div>
+</section>
+
+<section id="historias">
+    <h2>Las siete historias, un solo destino</h2>
+
+    <p class="intro">
+    Antes de compartir escenarios y conquistar millones de corazones,
+    cada integrante tuvo su propio camino. Estas son sus historias.
+    </p>
+
+    <br>
+
+    <div class="stories">
+
+        <article class="story">
+            <img src="images/rm.jpg.jpeg" alt="RM">
+
+            <div class="story-content">
+                <h3>RM - Kim Namjoon</h3>
+
+                <p><b>Nacimiento:</b> 12 de septiembre de 1994.</p>
+                <p><b>Lugar:</b> Seúl, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Desde joven, Namjoon mostró interés por la escritura,
+                la poesía y el rap. Comenzó a desarrollar su talento
+                en la escena del hip-hop underground de Corea del Sur.
+                Su habilidad para escribir y su pasión por la música
+                llamaron la atención de quienes estaban formando
+                un nuevo proyecto musical.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Fue uno de los primeros integrantes en unirse al proyecto.
+                Con el tiempo se convirtió en el líder de BTS,
+                acompañando al grupo durante su crecimiento.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                RM es reconocido por sus letras, su capacidad
+                para comunicar ideas y su trabajo como solista.
+                También ha desarrollado proyectos musicales
+                que muestran su lado artístico y reflexivo.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/jin.jpg.jpeg" alt="Jin">
+
+            <div class="story-content">
+                <h3>JIN - Kim Seokjin</h3>
+
+                <p><b>Nacimiento:</b> 4 de diciembre de 1992.</p>
+                <p><b>Lugar:</b> Gwacheon, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Jin tenía interés en la actuación y estudió
+                en la Universidad Konkuk, donde se preparó
+                en el área de cine y artes escénicas.
+                Su camino artístico tomó un rumbo diferente
+                cuando recibió una oportunidad en la música.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Fue descubierto por representantes de Big Hit
+                y posteriormente se unió al grupo.
+                Aunque al principio no tenía la misma experiencia
+                musical que otros aprendices, trabajó para
+                desarrollar sus habilidades como cantante.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                Jin se convirtió en uno de los vocalistas de BTS.
+                También ha desarrollado una carrera como solista,
+                mostrando su voz y su personalidad artística.
+                Es conocido por su sentido del humor y su cercanía
+                con los seguidores.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/suga.jpg.jpeg" alt="SUGA">
+
+            <div class="story-content">
+                <h3>SUGA - Min Yoongi</h3>
+
+                <p><b>Nacimiento:</b> 9 de marzo de 1993.</p>
+                <p><b>Lugar:</b> Daegu, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Yoongi descubrió su pasión por la música desde joven.
+                Se interesó por el rap, la producción y la composición.
+                Antes de BTS participó en la escena musical underground
+                de Daegu y trabajó para desarrollar su propio estilo.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Se unió a Big Hit con el sueño de trabajar
+                profesionalmente en la música. Con el tiempo
+                se convirtió en uno de los principales raperos
+                y productores del grupo.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                Además de BTS, desarrolló su proyecto individual
+                bajo el nombre de Agust D. Es reconocido por
+                sus composiciones, producción musical y letras
+                personales que expresan diferentes experiencias.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/jhope.jpg.jpeg" alt="j-hope">
+
+            <div class="story-content">
+                <h3>J-HOPE - Jung Hoseok</h3>
+
+                <p><b>Nacimiento:</b> 18 de febrero de 1994.</p>
+                <p><b>Lugar:</b> Gwangju, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Hoseok desarrolló desde joven una gran pasión
+                por el baile. Participó en actividades de danza
+                y se destacó por su energía, coordinación
+                y talento para el movimiento.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Se unió a Big Hit gracias a sus habilidades
+                como bailarín y su interés por la música.
+                Su experiencia en la danza se convirtió
+                en una parte muy importante de la identidad
+                artística del grupo.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                j-hope es reconocido por su energía en el escenario,
+                su rap y sus habilidades de baile. También ha
+                desarrollado una carrera como solista y ha
+                explorado diferentes estilos musicales.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/jimin.jpg.jpeg" alt="Jimin">
+
+            <div class="story-content">
+                <h3>JIMIN - Park Jimin</h3>
+
+                <p><b>Nacimiento:</b> 13 de octubre de 1995.</p>
+                <p><b>Lugar:</b> Busan, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Jimin mostró interés por la danza desde muy joven.
+                Estudió danza contemporánea en la Escuela Superior
+                de Artes de Busan y se destacó por su expresividad,
+                disciplina y talento para el baile.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Después de una audición, se trasladó a Seúl
+                para convertirse en aprendiz. Su formación
+                en danza y su dedicación le ayudaron a construir
+                su lugar dentro del grupo.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                Jimin es conocido por su voz, su elegancia
+                al bailar y su expresividad sobre el escenario.
+                También ha desarrollado proyectos musicales
+                individuales que muestran diferentes facetas
+                de su talento.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/v.jpg.jpeg" alt="V">
+
+            <div class="story-content">
+                <h3>V - Kim Taehyung</h3>
+
+                <p><b>Nacimiento:</b> 30 de diciembre de 1995.</p>
+                <p><b>Lugar:</b> Daegu, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Taehyung creció con interés por la música
+                y aprendió a tocar instrumentos como el saxofón.
+                Su personalidad creativa y su voz particular
+                fueron parte de su desarrollo artístico.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Asistió a una audición de Big Hit para acompañar
+                a un amigo y terminó participando también.
+                Fue seleccionado y comenzó su preparación
+                como aprendiz.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                V se convirtió en uno de los vocalistas
+                del grupo. Su estilo musical tiene influencias
+                de diferentes géneros y también ha explorado
+                la actuación y la música como solista.
+                </p>
+            </div>
+        </article>
+
+        <article class="story">
+            <img src="images/jungkook.jpg.jpeg" alt="Jungkook">
+
+            <div class="story-content">
+                <h3>JUNGKOOK - Jeon Jungkook</h3>
+
+                <p><b>Nacimiento:</b> 1 de septiembre de 1997.</p>
+                <p><b>Lugar:</b> Busan, Corea del Sur.</p>
+
+                <h4>Sus comienzos</h4>
+                <p>
+                Jungkook mostró interés por el canto y el baile
+                desde pequeño. Participó en una audición
+                del programa Superstar K y recibió interés
+                de varias agencias musicales.
+                </p>
+
+                <h4>Su llegada a BTS</h4>
+                <p>
+                Después de conocer diferentes propuestas,
+                eligió unirse a Big Hit. Se trasladó a Seúl
+                siendo muy joven para entrenar y prepararse
+                para su debut con BTS.
+                </p>
+
+                <h4>Su trayectoria</h4>
+                <p>
+                Con el paso de los años se destacó como vocalista
+                principal y bailarín. También desarrolló una
+                carrera como solista, explorando nuevos sonidos
+                y demostrando su versatilidad artística.
+                </p>
+            </div>
+        </article>
 
     </div>
 </section>
@@ -231,9 +564,8 @@ footer {
     <img src="images/bts-grupo.jpg.jpeg" alt="BTS juntos">
 
     <p>
-        Siete integrantes, una historia y millones de corazones
-        unidos por la música. BTS representa esfuerzo, amistad,
-        talento y perseverancia.
+    Siete integrantes, siete caminos diferentes y una historia
+    que terminó uniéndolos a través de la música.
     </p>
 </section>
 
@@ -242,11 +574,11 @@ footer {
         <h2>BTS PAVED THE WAY</h2>
 
         <p>
-            Esta expresión significa que BTS abrió caminos para que
-            otros artistas surcoreanos tuvieran mayor reconocimiento
-            internacional. El grupo llevó el K-pop a escenarios y
-            públicos de todo el mundo, demostrando que la música
-            puede unir culturas e idiomas.
+        Esta expresión significa que BTS abrió caminos para que
+        otros artistas surcoreanos tuvieran mayor reconocimiento
+        internacional. El grupo llevó el K-pop a escenarios y
+        públicos de todo el mundo, demostrando que la música
+        puede unir culturas e idiomas.
         </p>
     </div>
 </section>
@@ -268,6 +600,7 @@ footer {
 <footer>
     <p>Hecho con amor para ARMY 💜</p>
     <p>BTS · 7 FOREVER</p>
+    <p>Una historia, siete voces y millones de corazones.</p>
 </footer>
 
 </body>
